@@ -1,10 +1,48 @@
-Name and abbreviation,CAS no.,EC / List no.,Health Effects,Environmental Effects,Also appears on lists
-2-tert-butyl-4-methoxyphenol,25013-16-5,246-563-8,Yes,,List IIList III
-Bisphenol AF,1478-61-1,216-036-7,Yes,,List III
-Dipentyl phthalate,131-18-0,205-017-9,Yes,Yes,List III
-Octamethylcyclo-tetrasiloxane (D4),556-67-2,209-136-7,Yes,,List III
-Prochloraz,67747-09-5,266-994-5,Yes,Yes,List III
-Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,Yes,List IIList III
-Salicylic acid,69-72-7,200-712-3,Yes,,List III
-Triclocarban,101-20-2,202-924-1,Yes,,List III
-Tris(methylphenyl)phosphate,1330-78-5,215-548-8,Yes,,List III
+ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environmental effects,Year,Status,Regulatory Field,Also appears on lists
+123,Tris(methylphenyl)phosphate,1330-78-5,215-548-8,Yes,,2020,List III National Authority evaluation,,List III
+143,Bisphenol AF,1478-61-1,216-036-7,Yes,,2020,List III National Authority evaluation,,List III
+149,Dipentyl phthalate,131-18-0,205-017-9,Yes,,2020,List III National Authority evaluation,,List III
+150,Octamethylcyclo-tetrasiloxane (D4),556-67-2,209-136-7,Yes,,"2020, 2021",List III National Authority evaluation,,List III
+153,Triclocarban,101-20-2,202-924-1,Yes,Yes,2019,Corap List,REACH,List III
+153,Triclocarban,101-20-2,202-924-1,Yes,,2020,List III National Authority evaluation,,List III
+153,Triclocarban,101-20-2,202-924-1,Yes,,2019,Commission EDC list,Cosmetics,List III
+155,Salicylic acid,69-72-7,200-712-3,Yes,,2019,Commission EDC list,Cosmetics,List III
+155,Salicylic acid,69-72-7,200-712-3,Yes,,2020,List III National Authority evaluation,,List III
+163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,2014,Corap List,REACH,"List II, List III"
+163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,,2019,Commission EDC list,Cosmetics,"List II, List III"
+163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,2025,List III National Authority evaluation,,"List II, List III"
+163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,2025,Concluded ED in SEV,REACH,"List II, List III"
+165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,Yes,2015,Corap List,REACH,"List II, List III"
+165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,Yes,"2022, 2023",List III National Authority evaluation,,"List II, List III"
+165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,,Yes,2023,Concluded ED in SEV,REACH,"List II, List III"
+165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,,2019,Commission EDC list,Cosmetics,"List II, List III"
+165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,,Yes,2024,Classification proposed,CLH,"List II, List III"
+166,Resorcinol,108-46-3,203-585-2,Yes,Yes,2019,Corap List,REACH,"List II, List III"
+166,Resorcinol,108-46-3,203-585-2,Yes,,2020,Proposed for Candidate List,REACH,"List II, List III"
+166,Resorcinol,108-46-3,203-585-2,Yes,,2024,Classification proposed,CLH,"List II, List III"
+166,Resorcinol,108-46-3,203-585-2,Yes,,2019,Commission EDC list,Cosmetics,"List II, List III"
+166,Resorcinol,108-46-3,203-585-2,Yes,,2025,List III National Authority evaluation,,"List II, List III"
+174,Benzophenone-2 (BP-2),131-55-5,205-028-9,Yes,,2019,Commission EDC list,Cosmetics,List III
+174,Benzophenone-2 (BP-2),131-55-5,205-028-9,Yes,Yes,2025,List III National Authority evaluation,,List III
+177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,2014,Corap List,REACH,"List II, List III"
+177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,,2019,Commission EDC list,Cosmetics,"List II, List III"
+177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,2025,List III National Authority evaluation,,"List II, List III"
+233,Prochloraz,67747-09-5,266-994-5,Yes,,2020,List III National Authority evaluation,,List III
+249,Reaction products of phosphoryl trichloride and 2-methyloxirane (TCPP),1244733-77-4,807-935-0,Yes,Yes,2022,Corap List,REACH,"List II, List III"
+249,Reaction products of phosphoryl trichloride and 2-methyloxirane (TCPP),1244733-77-4,807-935-0,Yes,,2023,Concluded ED in SEV,REACH,"List II, List III"
+249,Reaction products of phosphoryl trichloride and 2-methyloxirane (TCPP),1244733-77-4,807-935-0,Yes,,2024,List III National Authority evaluation,,"List II, List III"
+249,Reaction products of phosphoryl trichloride and 2-methyloxirane (TCPP),1244733-77-4,807-935-0,Yes,,2024,Classification proposed,CLH,"List II, List III"
+250,Tris[2-chloro-1-(chloromethyl)ethyl] phosphate (TDCP),13674-87-8,237-159-2,Yes,,2024,Classification proposed,CLH,"List II, List III"
+250,Tris[2-chloro-1-(chloromethyl)ethyl] phosphate (TDCP),13674-87-8,237-159-2,Yes,,2025,List III National Authority evaluation,,"List II, List III"
+254,"Phenol, methylstyrenated; Oligomerisation and alkylation reaction products of 2-phenylpropene and phenol",68512-30-1,"270-966-8, 700-960-7",,Yes,2012,Corap List,REACH,"List II, List III"
+254,"Phenol, methylstyrenated; Oligomerisation and alkylation reaction products of 2-phenylpropene and phenol",68512-30-1,"270-966-8, 700-960-7",,Yes,2024,Concluded ED in SEV,REACH,"List II, List III"
+254,"Phenol, methylstyrenated; Oligomerisation and alkylation reaction products of 2-phenylpropene and phenol",68512-30-1,"270-966-8, 700-960-7",,Yes,2025,List III National Authority evaluation,,"List II, List III"
+264,2-tert-butyl-4-methoxyphenol (BHA),"25013-16-5, 121-00-6","246-563-8, 204-442-7",Yes,Yes,2015,Corap List,REACH,"List II, List III"
+264,2-tert-butyl-4-methoxyphenol (BHA),"25013-16-5, 121-00-6","246-563-8, 204-442-7",Yes,,2019,Commission EDC list,Cosmetics,"List II, List III"
+264,2-tert-butyl-4-methoxyphenol (BHA),"25013-16-5, 121-00-6","246-563-8, 204-442-7",Yes,,2022,List III National Authority evaluation,,"List II, List III"
+264,2-tert-butyl-4-methoxyphenol (BHA),"25013-16-5, 121-00-6","246-563-8, 204-442-7",Yes,Yes,2024,Concluded ED in SEV,REACH,"List II, List III"
+264,2-tert-butyl-4-methoxyphenol (BHA),"25013-16-5, 121-00-6","246-563-8, 204-442-7",Yes,Yes,2025,Classification proposed,CLH,"List II, List III"
+388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,2024,Corap List,REACH,"List II, List III"
+388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,2025,Concluded ED in SEV,REACH,"List II, List III"
+388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,2025,List III National Authority evaluation,,"List II, List III"
+744,"Lithium salts (lithium chloride, lithium carbonate, lithium hydroxide)","7447-41-8, 554-13-2, 1310-65-2","231-212-3, 209-062-5, 215-183-4",Yes,,2024,List III National Authority evaluation,,List III

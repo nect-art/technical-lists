@@ -192,11 +192,11 @@ const main = async () => {
   });
 
   // CLP
-  await treatDirtyCSV('./sources/clp.csv', 1, 3, ['Name', 'CAS', 'Classification', 'EC'], (name, newCas, record, newEc) => {
-    return [name, newCas, record[4], newEc];
+  await treatDirtyCSV('./sources/clp.csv', 3, 5, ['Name', 'CAS', 'Classification', 'EC'], (name, newCas, record, newEc) => {
+    return [name, newCas, record[6], newEc];
   }, treatEchaCas, isEchaCasEmpty, {
-    fromLine: 9,
-    ecIndex: 2,
+    fromLine: 7,
+    ecIndex: 4,
     isEcEmpty: isEchaCasEmpty,
     treatEc: (ec: string) => treatEchaCas(ec).flatMap((ec) => ec.replace(/^_$|^—$/, ''))
   }); 
@@ -245,12 +245,12 @@ const main = async () => {
   });
 
   for (let i = 2; i <= 4; i++) {
-    await treatDirtyCSV(`./sources/endocrinian-disruptor-eu-${i}.csv`, 0, 1, ['Name', 'CAS', 'Health effect', 'Environmental effect', 'EC'], (name, newCas, record, newEc) => {
-      return [name, newCas, record[3], record[4], newEc];
+    await treatDirtyCSV(`./sources/endocrinian-disruptor-eu-${i}.csv`, 1, 2, ['Name', 'CAS', 'Health effect', 'Environmental effect', 'EC'], (name, newCas, record, newEc) => {
+      return [name, newCas, record[4], record[5], newEc];
     }, treatEdListCas, (cas) => cas === '', {
       delimiter: ',',
       fromLine: 2,
-      ecIndex: 2,
+      ecIndex: 3,
     });
   }
   await treatDirtyCSV('./sources/endocrinian-disruptor-deduct.csv', 3, 1, ['Name', 'CAS'], (name, newCas) => {
