@@ -113,19 +113,26 @@ export class Matter {
 }
 
 const CMR_REGEX = /carc|muta|repr|lact|CMR/i;
+export const isCorapCMR = (matter: Matter) => {
+    return (matter.euCorapConcern && matter.euCorapConcern?.match(CMR_REGEX) !== null);
+  }
 export const isCMR = (matter: Matter) => {
     return (
         (matter.euClpClassification && matter.euClpClassification?.match(CMR_REGEX) !== null)
-        || (matter.euCorapConcern && matter.euCorapConcern?.match(CMR_REGEX) !== null)
+        || isCorapCMR(matter)
         || matter.reachIntentionConcern.match(CMR_REGEX) !== null
         || (matter.circ && matter.circ?.match(/1|2A|2B|3/) !== null)
         || matter.ifraAutoclassified
     );
   }
+
+export const isCorapPE = (matter: Matter) => {
+  return matter.euCorapConcern && matter.euCorapConcern?.match(/endocrin/i) !== null;
+}
 export const isPE = (matter: Matter) => {
   return matter.euEndocrinianDisruptor
  || matter.deductEndocrinianDisruptor
- || (matter.euCorapConcern && matter.euCorapConcern?.match(/endocrin/i) !== null)
+ || isCorapPE(matter)
  || matter.reachIntentionConcern.match(/endocrin/i) !== null;
 }
 

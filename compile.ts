@@ -6,11 +6,35 @@ import {
   shouldBeIncluded,
   isPE,
   isCMR,
-  appendIfNotUndefined
+  isCorapPE,
+  isCorapCMR,
 } from './utils';
 import { CustomSet } from './set';
 import { promises as fs } from 'fs';
 import { stringify } from 'csv-stringify';
+
+const corapSubstances = [
+  { cas: '104-76-7', risk: null },
+  { cas: '103-09-3', risk: null },
+  { cas: '32388-55-9', risk: ['Repr. 1B'] },
+  { cas: '98-85-1', risk: ['Carc. 2'] },
+  { cas: '100-52-7', risk: ['Repr. 1B'] },
+  { cas: '71-36-3', risk: null },
+  { cas: '7681-57-4', risk: null },
+  { cas: '105-59-9', risk: null },
+  { cas: '118-60-5', risk: ['ED Env'] },
+  { cas: '97-63-2', risk: null },
+  { cas: '123-51-3', risk: ['Repr. 1B'] },
+  { cas: '78-83-1', risk: ['Repr. 1B'] },
+  { cas: '1843-05-06', risk: ['Repr. 1B'] },
+  { cas: '119-40-0', risk: null },
+  { cas: '109-60-4', risk: ['Repr. 1B'] },
+  { cas: '38083-17-9', risk: ['ED Env 1'] },
+  { cas: '868-77-9', risk: null },
+  { cas: '2835-95-2', risk: ['Muta. 2'] },
+  { cas: '581-27-5', risk: null },
+  { cas: '55-55-0', risk: ['Muta. 2'] },
+];
 
 const allMatters: CustomSet<Matter> = new CustomSet((a: Matter, b: Matter) => {
   return a.equals(b);
@@ -52,7 +76,7 @@ const main = async () => {
     // }
   });
 
-  /* await processFile('./treated/eu-annex-iii-treated.csv', (record) => {
+  await processFile('./treated/eu-annex-iii-treated.csv', (record) => {
     const [name, cas, type, amendment] = record;
     const newMatter: Matter = new Matter(name);
     newMatter.cas = new CAS(cas);
@@ -73,7 +97,7 @@ const main = async () => {
     if (!found) {
       allMatters.add(newMatter);
     }
-  }); */
+  });
 
   // COSMETIC REGULATION
   await processFile('./treated/eu-annex-ii-treated.csv', (record) => {
@@ -177,9 +201,6 @@ const main = async () => {
 
   // REACH
   await processFile('./treated/reach-corap-treated.csv', (record) => {
-    if (record[3]?.match(/concluded|withdrawn/i) !== null) {
-      return;
-    }
     const cas = new CAS(record[1]);
     const iterator = allMatters.values();
     while (true) {
@@ -189,6 +210,16 @@ const main = async () => {
       }
       if (matter.value.cas?.equals(cas)) {
         matter.value.euCorapConcern = record[2];
+        const matterReviewed = corapSubstances.find((substance) => substance.cas === cas.toString());
+        if (matterReviewed) {
+          if (matterReviewed.risk === null) {
+            matter.value.euCorapConcern = '';
+          } else {
+            matter.value.euCorapConcern = `"${matterReviewed.risk.join('"')}`;
+          }
+        } else if (!isPE(matter.value) && !isCMR(matter.value) && (isCorapCMR(matter.value) || isCorapPE(matter.value))) {
+          console.warn(`CAS ${cas.toString()} not reviewed!`);
+        }
       }
     }
   });
@@ -232,20 +263,19 @@ const main = async () => {
     'CAS',
     'CMR',
     'PE',
+    'NCS',
   ]);
   allMatters.forEach((matter) => {
     const matterIsCMR = isCMR(matter);
     const matterIsPE = isPE(matter);
-    if (
-      shouldBeIncluded(matter)
-      && (matterIsCMR || matterIsPE)
-    ) {
+    if (matterIsPE || matterIsCMR) {
       compiledCsv.push([
         matter.name,
         matter.otherNames.join(' / '),
         matter.cas ? matter.cas.toString() : '',
         matterIsCMR ? 'yes' : '',
         matterIsPE ? 'yes' : '',
+        matter.ncs ? 'yes' : '',
       ]);
     }
   });
