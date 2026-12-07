@@ -8,7 +8,7 @@ The sources are the following:
 
 - [Annex III of restricted substances in the European Cosmetic Products Regulation](https://echa.europa.eu/fr/cosmetics-restricted-substances) (`sources/eu-annex-iii.csv` --- not used in the compilation)
 
-- [IFRA transparency list](https://ifrafragrance.org/priorities/ingredients/ifra-transparency-list) (`sources/ifra.csv`)
+- [IFRA transparency list](https://ifrafragrance.org/transparency-list) (`sources/ifra.csv`). The site has no download, so `yarn scrape:ifra` scrapes it into `sources/ifra.csv`.
 - [IFRA standards](https://ifrafragrance.org/safe-use/library) (`sources/restricted-ifra.csv`). 
     See also [https://ifrafragrance.org/safe-use/library](https://plushfolly.com/epages/c4309d3d-6444-497a-81dd-1c01462e73bd.sf/en_GB/?ObjectPath=/Shops/c4309d3d-6444-497a-81dd-1c01462e73bd/Categories/Category3/IFRA_Restrictions)
  

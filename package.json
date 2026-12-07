@@ -5,7 +5,8 @@
   "license": "MIT",
   "scripts": {
     "treat": "ts-node treat-sources.ts",
-    "compile": "ts-node compile.ts"
+    "compile": "ts-node compile.ts",
+    "scrape:ifra": "ts-node scrape-ifra.ts"
   },
   "dependencies": {
     "csv": "^6.4.1",
