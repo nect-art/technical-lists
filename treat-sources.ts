@@ -217,14 +217,12 @@ const main = async () => {
   });
 
   // CLP
-  await treatDirtyCSV('./sources/clp.csv', 3, 5, ['Name', 'CAS', 'Classification', 'EC'], (name, newCas, record, newEc) => {
-    return [name, newCas, record[6], newEc];
+  await treatDirtyCSV('./sources/clp.csv', 0, 2, ['Name', 'CAS', 'Classification', 'EC'], (name, newCas, record, newEc) => {
+    return [name, newCas, record[4], newEc];
   }, treatEchaCas, isEchaCasEmpty, {
-    fromLine: 7,
-    ecIndex: 4,
+    ecIndex: 1,
     isEcEmpty: isEchaCasEmpty,
-    treatEc: (ec: string) => treatEchaCas(ec).flatMap((ec) => ec.replace(/^_$|^—$/, ''))
-  }); 
+  });
 
   await treatDirtyCSV('./sources/circ.csv', 1, 0, ['Name', 'CAS', 'Standard'], (name, newCas, record) => {
     // TODO
