@@ -47,8 +47,8 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 344,"23-(nonylphenoxy)-3,6,9,12,15,18,21-heptaoxatricosan-1-ol",27177-05-5,248-293-6,,Yes,Environmental candidate list,REACH,2013,List I
 326,"26-(4-Nonylphenoxy)-3,6,9,12,15,18,21,24- octaoxahexacosan -1-ol",14409-72-4,604-395-6,,Yes,Environmental authorisation list,REACH,2017,List I
 326,"26-(4-Nonylphenoxy)-3,6,9,12,15,18,21,24- octaoxahexacosan -1-ol",14409-72-4,604-395-6,,Yes,Environmental candidate list,REACH,2013,List I
-345,"26-(nonylphenoxy)-3,6,9,12,15,18,21,24-octaoxahexacosan-1-ol",26571-11-9,247-816-5,,Yes,Environmental candidate list,REACH,2013,List I
 345,"26-(nonylphenoxy)-3,6,9,12,15,18,21,24-octaoxahexacosan-1-ol",26571-11-9,247-816-5,,Yes,Environmental authorisation list,REACH,2017,List I
+345,"26-(nonylphenoxy)-3,6,9,12,15,18,21,24-octaoxahexacosan-1-ol",26571-11-9,247-816-5,,Yes,Environmental candidate list,REACH,2013,List I
 784,"29-(nonylphenoxy)-3,6,9,12,15,18,21,24,27-nonaoxanonacosanol",27177-08-8,248-294-1,,Yes,Environmental authorisation list,REACH,2017,List I
 784,"29-(nonylphenoxy)-3,6,9,12,15,18,21,24,27-nonaoxanonacosanol",27177-08-8,248-294-1,,Yes,Environmental candidate list,REACH,2013,List I
 332,"3,6,9,12-Tetraoxatetradecan-1-ol, 14-(4-nonylphenoxy)-",20636-48-0,,,Yes,Environmental authorisation list,REACH,2017,List I
@@ -92,12 +92,12 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 351,4-isododecylphenol,27459-10-5,608-055-8,Yes,,Health candidate list,REACH,2021,List I
 343,"4-Nonylphenol, branched, ethoxylated",127087-87-0,932-098-4,,Yes,Environmental authorisation list,REACH,2017,List I
 343,"4-Nonylphenol, branched, ethoxylated",127087-87-0,932-098-4,,Yes,Environmental candidate list,REACH,2013,List I
-339,"4-Nonylphenol, branched, ethoxylated 1 - 2.5 moles ethoxylated",127087-87-0,500-315-8,,Yes,Environmental authorisation list,REACH,2017,List I
 339,"4-Nonylphenol, branched, ethoxylated 1 - 2.5 moles ethoxylated",127087-87-0,500-315-8,,Yes,Environmental candidate list,REACH,2013,List I
+339,"4-Nonylphenol, branched, ethoxylated 1 - 2.5 moles ethoxylated",127087-87-0,500-315-8,,Yes,Environmental authorisation list,REACH,2017,List I
 328,"4-Nonylphenol, ethoxylated 1 - 2.5 moles ethoxylated",26027-38-3,500-045-0,,Yes,Environmental authorisation list,REACH,2017,List I
 328,"4-Nonylphenol, ethoxylated 1 - 2.5 moles ethoxylated",26027-38-3,500-045-0,,Yes,Environmental candidate list,REACH,2013,List I
-342,4-t-Nonylphenol-diethoxylate,156609-10-8,,,Yes,Environmental candidate list,REACH,2013,List I
 342,4-t-Nonylphenol-diethoxylate,156609-10-8,,,Yes,Environmental authorisation list,REACH,2017,List I
+342,4-t-Nonylphenol-diethoxylate,156609-10-8,,,Yes,Environmental candidate list,REACH,2013,List I
 160,4-tert-butylphenol,98-54-4,202-679-0,,Yes,Environmental candidate list,REACH,2019,List I
 160,4-tert-butylphenol,98-54-4,202-679-0,,Yes,Corap List,REACH,2014,List I
 348,"4,4'-(1-methylpropylidene)bisphenol: Bisphenol B",77-40-7,201-025-1,,Yes,Environmental candidate list,REACH,2021,List I
@@ -116,10 +116,10 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 366,Benthiavalicarb,413615-35-7,609-913-4,Yes,,Concluded ED in EFSA opinion,PPPR,2021,List I
 132,Benzyl butyl phthalate (BBP),85-68-7,201-622-7,Yes,,Health authorisation list,REACH,2021,List I
 132,Benzyl butyl phthalate (BBP),85-68-7,201-622-7,Yes,,Health candidate list,REACH,2017,List I
-133,Bis(2-ethylhexyl) phthalate (DEHP),117-81-7,204-211-0,,Yes,Environmental authorisation list,REACH,2021,List I
 133,Bis(2-ethylhexyl) phthalate (DEHP),117-81-7,204-211-0,Yes,,Health authorisation list,REACH,2021,List I
 133,Bis(2-ethylhexyl) phthalate (DEHP),117-81-7,204-211-0,,Yes,Environmental candidate list,REACH,2017,List I
 133,Bis(2-ethylhexyl) phthalate (DEHP),117-81-7,204-211-0,Yes,,Health candidate list,REACH,2014,List I
+133,Bis(2-ethylhexyl) phthalate (DEHP),117-81-7,204-211-0,,Yes,Environmental authorisation list,REACH,2021,List I
 144,Butyl 4-hydroxybenzoate; Butylparaben,94-26-8,202-318-7,Yes,,Commission EDC list,Cosmetics,2019,List I
 144,Butyl 4-hydroxybenzoate; Butylparaben,94-26-8,202-318-7,Yes,,Health candidate list,REACH,2020,List I
 144,Butyl 4-hydroxybenzoate; Butylparaben,94-26-8,202-318-7,Yes,,List III National Authority evaluation,,2020,List I
@@ -132,6 +132,7 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 134,Dibutyl phthalate (DBP),84-74-2,201-557-4,Yes,,Health authorisation list,REACH,2021,List I
 134,Dibutyl phthalate (DBP),84-74-2,201-557-4,,Yes,Environmental candidate list,REACH,2023,List I
 134,Dibutyl phthalate (DBP),84-74-2,201-557-4,Yes,,Health candidate list,REACH,2017,List I
+141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,Yes,Yes,Classification proposed,CLH,2026,"List I, List II"
 141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,,Yes,Concluded ED in SEV,REACH,2023,"List I, List II"
 141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,Yes,,Health candidate list,REACH,2018,"List I, List II"
 141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,,Yes,Corap List,REACH,2017,"List I, List II"
@@ -163,8 +164,8 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 327,"Nonylphenol, branched, ethoxylated 1 - 2.5 moles ethoxylated",68412-54-4,500-209-1,,Yes,Corap List,REACH,2016,List I
 327,"Nonylphenol, branched, ethoxylated 1 - 2.5 moles ethoxylated",68412-54-4,500-209-1,,Yes,Environmental authorisation list,REACH,2017,List I
 327,"Nonylphenol, branched, ethoxylated 1 - 2.5 moles ethoxylated",68412-54-4,500-209-1,,Yes,Environmental candidate list,REACH,2013,List I
-329,"Nonylphenol, ethoxylated",9016-45-9,500-024-6,,Yes,Environmental candidate list,REACH,2013,List I
 329,"Nonylphenol, ethoxylated",9016-45-9,500-024-6,,Yes,Environmental authorisation list,REACH,2017,List I
+329,"Nonylphenol, ethoxylated",9016-45-9,500-024-6,,Yes,Environmental candidate list,REACH,2013,List I
 323,"Nonylphenol, ethoxylated (10-EO)",9016-45-9,931-755-2,,Yes,Environmental authorisation list,REACH,2017,List I
 323,"Nonylphenol, ethoxylated (10-EO)",9016-45-9,931-755-2,,Yes,Environmental candidate list,REACH,2013,List I
 322,"Nonylphenol, ethoxylated (15-EO)",9016-45-9,931-756-8,,Yes,Environmental authorisation list,REACH,2017,List I
@@ -197,9 +198,9 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 312,"Phenol, 4-nonyl-, branched",84852-15-3,284-325-5,,Yes,Environmental candidate list,REACH,2012,List I
 270,"Phenol, 4-nonyl-, phosphite (3:1)",3050-88-2,608-492-4,,Yes,Environmental candidate list,REACH,2019,List I
 283,"Phenol, 4-tert-heptyl-",288864-02-8,,,Yes,Environmental candidate list,REACH,2017,List I
+356,"Phenol, dodecyl-, branched",121158-58-5,310-154-3,Yes,Yes,Corap List,REACH,2021,List I
 356,"Phenol, dodecyl-, branched",121158-58-5,310-154-3,,Yes,Environmental candidate list,REACH,2021,List I
 356,"Phenol, dodecyl-, branched",121158-58-5,310-154-3,Yes,,Health candidate list,REACH,2021,List I
-356,"Phenol, dodecyl-, branched",121158-58-5,310-154-3,Yes,Yes,Corap List,REACH,2021,List I
 282,"Phenol, heptyl derivs",72624-02-3,276-743-1,,Yes,Environmental candidate list,REACH,2017,List I
 314,"Phenol, nonyl-, branched",90481-04-2,291-844-0,,Yes,Environmental candidate list,REACH,2012,List I
 273,"Phenol, p-isononyl-, phosphite (3:1)",31631-13-7,,,Yes,Environmental candidate list,REACH,2019,List I
@@ -220,13 +221,13 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 373,Propiconazole,60207-90-1,262-104-4,Yes,,Concluded ED in BPC opinion,BPR,2022,List I
 274,"Reaction product of 1,3,4-thiadiazolidine-2,5-dithione, formaldehyde and phenol, heptyl derivs.",1471311-26-8,939-460-0,,Yes,Environmental authorisation list,REACH,2022,List I
 274,"Reaction product of 1,3,4-thiadiazolidine-2,5-dithione, formaldehyde and phenol, heptyl derivs.",1471311-26-8,939-460-0,,Yes,Environmental candidate list,REACH,2018,List I
-382,Triflusulfuron-methyl,126535-15-7,603-146-9,Yes,Yes,Legally adopted,PPPR,2024,List I
 382,Triflusulfuron-methyl,126535-15-7,603-146-9,Yes,Yes,Concluded ED in EFSA opinion,PPPR,2022,List I
+382,Triflusulfuron-methyl,126535-15-7,603-146-9,Yes,Yes,Legally adopted,PPPR,2024,List I
 181,Triphenyl phosphate (TPP),115-86-6,204-112-2,Yes,Yes,Corap List,REACH,2017,List I
 181,Triphenyl phosphate (TPP),115-86-6,204-112-2,Yes,,Commission EDC list,Cosmetics,2019,List I
 181,Triphenyl phosphate (TPP),115-86-6,204-112-2,,Yes,Concluded ED in SEV,REACH,2023,List I
 181,Triphenyl phosphate (TPP),115-86-6,204-112-2,,Yes,Environmental candidate list,REACH,2024,List I
+271,"Tris (4-nonylphenol, branched) phosphite (TNPP)",,701-028-2,,Yes,Proposed for Candidate List,REACH,2024,List I
 271,"Tris (4-nonylphenol, branched) phosphite (TNPP)",,701-028-2,,Yes,Environmental candidate list,REACH,2019,List I
 271,"Tris (4-nonylphenol, branched) phosphite (TNPP)",,701-028-2,,Yes,List III National Authority evaluation,,2024,List I
-271,"Tris (4-nonylphenol, branched) phosphite (TNPP)",,701-028-2,,Yes,Proposed for Candidate List,REACH,2024,List I
 269,Tris(nonylphenyl) phosphite,26523-78-4,247-759-6,,Yes,Environmental candidate list,REACH,2019,List I

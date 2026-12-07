@@ -3,10 +3,12 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,,Yes,Corap List,2017,REACH,"List I, List II"
 141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,Yes,,Health candidate list,2018,REACH,"List I, List II"
 141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,,Yes,Concluded ED in SEV,2023,REACH,"List I, List II"
+141,Dicyclohexyl phthalate (DCHP),84-61-7,201-545-9,Yes,Yes,Classification proposed,2026,CLH,"List I, List II"
 163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,Corap List,2014,REACH,"List II, List III"
 163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,,Commission EDC list,2019,Cosmetics,"List II, List III"
 163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,List III National Authority evaluation,2025,,"List II, List III"
 163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,Concluded ED in SEV,2025,REACH,"List II, List III"
+163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,Classification proposed,2025,CLH,"List II, List III"
 165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,Yes,Corap List,2015,REACH,"List II, List III"
 165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,Yes,List III National Authority evaluation,"2022, 2023",,"List II, List III"
 165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,,Yes,Concluded ED in SEV,2023,REACH,"List II, List III"
@@ -21,6 +23,7 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,Corap List,2014,REACH,"List II, List III"
 177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,,Commission EDC list,2019,Cosmetics,"List II, List III"
 177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,List III National Authority evaluation,2025,,"List II, List III"
+177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,Classification proposed,2026,CLH,"List II, List III"
 178,Decamethylcyclopentasiloxane (D5),541-02-6,208-764-9,Yes,,Commission EDC list,2019,Cosmetics,List II
 179,Cyclomethicone,"69430-24-6, 556-67-2, 541-02-6, 540-97-6","614-966-1, 209-136-7, 208-764-9, 208-762-8",Yes,,Commission EDC list,2019,Cosmetics,List II
 182,Deltamethrin,52918-63-5,258-256-6,Yes,,Commission EDC list,2019,Cosmetics,List II
@@ -38,18 +41,18 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 201,"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl acrylate",17527-29-6,241-527-8,,Yes,Corap List,2016,REACH,List II
 202,"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl methacrylate",2144-53-8,218-407-9,,Yes,Corap List,2016,REACH,List II
 204,3-methylpyrazole,1453-58-3,215-925-7,,Yes,Corap List,2018,REACH,List II
-207,4-(4-isopropoxyphenylsulfonyl)phenol (D-8),95235-30-6,405-520-5,,Yes,Corap List,2026,REACH,List II
+207,4-(4-isopropoxyphenylsulfonyl)phenol (D-8),95235-30-6,405-520-5,,Yes,Corap List,2027,REACH,List II
 211,"6,6'-di-tert-butyl-4,4'-butylidenedi-m-cresol",85-60-9,201-618-5,Yes,,Corap List,2019,REACH,List II
 214,Ammonium perchlorate,7790-98-9,232-235-1,Yes,Yes,Corap List,2015,REACH,List II
 214,Ammonium perchlorate,7790-98-9,232-235-1,,Yes,Concluded ED in SEV,2016,REACH,List II
+214,Ammonium perchlorate,7790-98-9,232-235-1,No,Yes,Classification proposed,2026,CLH,List II
 216,Benzotriazole,95-14-7,202-394-1,Yes,,Corap List,2016,REACH,List II
 216,Benzotriazole,95-14-7,202-394-1,,Yes,Concluded ED in SEV,2024,REACH,List II
 218,Bis(2-propylheptyl) phthalate,53306-54-0,258-469-4,,Yes,Corap List,2020,REACH,List II
-220,Butanone,78-93-3,201-159-0,Yes,,Corap List,2018,REACH,List II
 226,dioctyltin oxide,870-08-6,212-791-1,Yes,Yes,Corap List,2024,REACH,List II
-226,dioctyltin oxide,870-08-6,212-791-1,Yes,Yes,Classification proposed,2025,CLH,List II
 236,Sodium perchlorate,7601-89-0,231-511-9,Yes,Yes,Corap List,2015,REACH,List II
 236,Sodium perchlorate,7601-89-0,231-511-9,,Yes,Concluded ED in SEV,2016,REACH,List II
+236,Sodium perchlorate,7601-89-0,231-511-9,No,Yes,Classification proposed,2026,CLH,List II
 240,"Phenol, styrenated (reaction mass of 2,4,6-tris(1-phenyl-ethyl)phenol and Bis(1-phenylethyl) phenol)",61788-44-1,262-975-0,Yes,Yes,Corap List,2014,REACH,List II
 240,"Phenol, styrenated (reaction mass of 2,4,6-tris(1-phenyl-ethyl)phenol and Bis(1-phenylethyl) phenol)",61788-44-1,262-975-0,,Yes,Concluded ED in SEV,2023,REACH,List II
 241,Isopentyl p-methoxycinnamate,71617-10-2,275-702-5,,Yes,Corap List,2016,REACH,List II
@@ -88,7 +91,9 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,Corap List,2024,REACH,"List II, List III"
 388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,Concluded ED in SEV,2025,REACH,"List II, List III"
 388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,List III National Authority evaluation,2025,,"List II, List III"
+388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,Classification proposed,2026,CLH,"List II, List III"
 389,"4,4'-isopropylidenebis[2-allylphenol]",1745-89-7,217-121-1,Yes,Yes,Corap List,2024,REACH,List II
+389,"4,4'-isopropylidenebis[2-allylphenol]",1745-89-7,217-121-1,Yes,,Classification proposed,2026,CLH,List II
 390,"2,4,6-tribromophenol",118-79-6,204-278-6,Yes,Yes,Corap List,2024,REACH,List II
 391,"2,2'-[(1-methylethylidene)bis(4,1-phenyleneoxy)]bisethyl diacetate",19224-29-4,242-895-2,Yes,Yes,Corap List,2024,REACH,List II
 392,"(1-methylethylidene)bis(4,1-phenyleneoxy-3,1-propanediyl) bismethacrylate",27689-12-9,248-607-1,Yes,Yes,Corap List,2024,REACH,List II
@@ -111,4 +116,18 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 824,"Diisopentyl phthalate; di-n-pentyl phthalate; 1,2-benzenedicarboxylic acid, dipentyl ester, branched and linear; n-pentyl-isopentyl phthalate",-,-,Yes,Yes,Classification proposed,2025,CLH,List II
 826,"α-cyano-3-phenoxybenzyl 3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate (Cypermethrin)",52315-07-8,257-842-9,Yes,Yes,Classification proposed,2025,CLH,List II
 842,Potassium chlorate,3811-04-9,223-289-7,Yes,,Classification proposed,2025,CLH,List II
-848,Chloroethane,75-00-3,200-830-5,Yes,,Classification proposed,2025,CLH,List II
+848,Chloroethane,75-00-3,200-830-5,Yes,Yes,Classification proposed,2025,CLH,List II
+859,Methyl N-{[dimethoxy(methyl)silyl]methyl}carbamate,23432-65-7,457-690-5,Yes,Yes,Corap List,2026,REACH,List II
+861,"1,1,2,2,3,3,4,4,4-nonafluorobutane-1-sulphonic acid",375-73-5,206-793-1,Yes,,Classification proposed,2026,CLH,List II
+863,Cyflufenamid,180409-60-3,605-896-2,Yes,Yes,Classification proposed,2026,CLH,List II
+866,Climbazole,38083-17-9,253-775-4,,,,,,List II
+866,Climbazole,38083-17-9,253-775-4,,Yes,Classification proposed,2026,CLH,List II
+868,Phenmedipham,13684-63-4,237-199-0,No,Yes,Concluded ED in EFSA opinion,2025,PPPR,List II
+870,Cinmethylin,87818-31-3,402-410-9,Yes,,Concluded ED in EFSA opinion,2026,PPPR,List II
+872,"3,5,5-trimethylcyclohex-2-enone",78-59-1,201-126-0,Yes,No,Classification proposed,2026,CLH,List II
+874,p-(1-phenylethyl)phenol,1988-89-2,217-864-1,No,Yes,Classification proposed,2026,CLH,List II
+876,"Reaction products of ammonium bromide and sodium hypochlorite, generated in-situ",-,-,No,Yes,Concluded ED in BPC opinion,2026,BPR,List II
+878,Zineb,12122-67-7,235-180-1,Yes,Yes,Concluded ED in BPC opinion,2026,BPR,List II
+883,Iodine,7553-56-2,231-442-4,Yes,Yes,Concluded ED in BPC opinion,2022,BPR,List II
+887,PVP-iodine,25655-41-8,607-771-8,Yes,Yes,Concluded ED in BPC opinion,2022,BPR,List II
+890,Proquinazid,189278-12-4,606-168-7,Yes,No,Concluded ED in EFSA opinion,2026,PPPR,List II

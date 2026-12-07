@@ -12,6 +12,7 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,,2019,Commission EDC list,Cosmetics,"List II, List III"
 163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,2025,List III National Authority evaluation,,"List II, List III"
 163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,2025,Concluded ED in SEV,REACH,"List II, List III"
+163,Oxybenzone (BP-3),131-57-7,205-031-5,Yes,Yes,2025,Classification proposed,CLH,"List II, List III"
 165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,Yes,2015,Corap List,REACH,"List II, List III"
 165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,Yes,Yes,"2022, 2023",List III National Authority evaluation,,"List II, List III"
 165,Propyl 4-hydroxybenzoate; Propylparaben,94-13-3,202-307-7,,Yes,2023,Concluded ED in SEV,REACH,"List II, List III"
@@ -27,6 +28,7 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,2014,Corap List,REACH,"List II, List III"
 177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,,2019,Commission EDC list,Cosmetics,"List II, List III"
 177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,2025,List III National Authority evaluation,,"List II, List III"
+177,Methyl 4-hydroxybenzoate (Methylparaben),99-76-3,202-785-7,Yes,Yes,2026,Classification proposed,CLH,"List II, List III"
 233,Prochloraz,67747-09-5,266-994-5,Yes,,2020,List III National Authority evaluation,,List III
 249,Reaction products of phosphoryl trichloride and 2-methyloxirane (TCPP),1244733-77-4,807-935-0,Yes,Yes,2022,Corap List,REACH,"List II, List III"
 249,Reaction products of phosphoryl trichloride and 2-methyloxirane (TCPP),1244733-77-4,807-935-0,Yes,,2023,Concluded ED in SEV,REACH,"List II, List III"
@@ -45,4 +47,5 @@ ID (for name),Name and abbreviation,CAS no.,EC / List no.,Health effects,Environ
 388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,2024,Corap List,REACH,"List II, List III"
 388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,2025,Concluded ED in SEV,REACH,"List II, List III"
 388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,2025,List III National Authority evaluation,,"List II, List III"
+388,"4,4'-isopropylidenedi-2,6-xylol (TMBPA)",5613-46-7,227-033-5,Yes,Yes,2026,Classification proposed,CLH,"List II, List III"
 744,"Lithium salts (lithium chloride, lithium carbonate, lithium hydroxide)","7447-41-8, 554-13-2, 1310-65-2","231-212-3, 209-062-5, 215-183-4",Yes,,2024,List III National Authority evaluation,,List III
