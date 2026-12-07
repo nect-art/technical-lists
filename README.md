@@ -12,7 +12,7 @@ The sources are the following:
 - [IFRA standards](https://ifrafragrance.org/safe-use/library) (`sources/restricted-ifra.csv`). 
     See also [https://ifrafragrance.org/safe-use/library](https://plushfolly.com/epages/c4309d3d-6444-497a-81dd-1c01462e73bd.sf/en_GB/?ObjectPath=/Shops/c4309d3d-6444-497a-81dd-1c01462e73bd/Categories/Category3/IFRA_Restrictions)
  
-- [REACH CoRAP list](https://echa.europa.eu/fr/information-on-chemicals/evaluation/community-rolling-action-plan/corap-table) (`sources/reach-corap.txt`)
+- [REACH CoRAP list](https://chem.echa.europa.eu/activity-lists/substanceEvaluation) (`sources/reach-corap.csv`)
 
 
 - [Registry of SVHC intentions until outcome](https://echa.europa.eu/fr/registry-of-svhc-intentions) (`sources/reach-svhc-intentions-until-outcome.csv`)

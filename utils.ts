@@ -160,13 +160,13 @@ export const isCMR = (matter: Matter) => {
   }
 
 export const isCorapPE = (matter: Matter) => {
-  return matter.euCorapConcern && matter.euCorapConcern?.match(/endocrin/i) !== null;
+  return matter.euCorapConcern && matter.euCorapConcern?.match(/endocrine disruptor for human health|ED HH/i) !== null;
 }
 export const isPE = (matter: Matter) => {
   return matter.euEndocrinianDisruptor
  || matter.deductEndocrinianDisruptor
  || isCorapPE(matter)
- || matter.reachIntentionConcern.match(/endocrin/i) !== null;
+ || matter.reachIntentionConcern.match(/endocrin.*human health/i) !== null;
 }
 
 export async function processFile<T>(filename: string, action: (record: string[]) => void) {

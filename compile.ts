@@ -6,8 +6,6 @@ import {
   shouldBeIncluded,
   isPE,
   isCMR,
-  isCorapPE,
-  isCorapCMR,
 } from './utils';
 import { CustomSet } from './set';
 import { promises as fs } from 'fs';
@@ -221,6 +219,7 @@ const main = async () => {
   });
 
   // REACH
+  const unreviewedCorapMatters = new Set<Matter>();
   await processFile('./treated/reach-corap-treated.csv', (record) => {
     const cas = new CAS(record[1]);
     const iterator = allMatters.values();
@@ -238,8 +237,8 @@ const main = async () => {
           } else {
             matter.value.euCorapConcern = `"${matterReviewed.risk.join('"')}`;
           }
-        } else if (!isPE(matter.value) && !isCMR(matter.value) && (isCorapCMR(matter.value) || isCorapPE(matter.value))) {
-          console.warn(`CAS ${cas.toString()} not reviewed!`);
+        } else {
+          unreviewedCorapMatters.add(matter.value);
         }
       }
     }
@@ -257,7 +256,9 @@ const main = async () => {
         break;
       }
       if (matter.value.cas?.equals(cas)) {
-          matter.value.reachIntentionConcern = record[2];
+          matter.value.reachIntentionConcern = [matter.value.reachIntentionConcern, record[2]]
+            .filter((concern) => concern !== '')
+            .join('; ');
       }
     }
   });
@@ -299,6 +300,12 @@ const main = async () => {
       && !matter.ifraProhibited
       && !matter.ifraRestricted
     ) {
+      if (unreviewedCorapMatters.has(matter)) {
+        const withoutCorap = Object.assign(new Matter(matter.name), matter, { euCorapConcern: undefined });
+        if (!isCMR(withoutCorap) && !isPE(withoutCorap)) {
+          console.warn(`CAS ${matter.cas?.toString()} not reviewed!`);
+        }
+      }
       compiledCsv.push([
         matter.name,
         // CLP names list synonyms separated by ";", which spreadsheet imports

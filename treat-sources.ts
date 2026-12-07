@@ -1,5 +1,6 @@
 import {promises as fs} from 'fs';
 import { parse } from 'csv-parse';
+import { parse as parseSync } from 'csv-parse/sync';
 import { stringify } from 'csv-stringify';
 import { checkCAS, checkEC, removeBrackets } from './utils';
 import { finished } from 'stream/promises';
@@ -59,6 +60,30 @@ const treatRestrictedIfraCas = (cas: string) => {
 
 export const treatCorapCas = (cas: string) => {
   return [cas.replace(/^-/, '')];
+}
+
+// In the CoRAP export, columns 0 to 12 describe one evaluation and repeat on
+// every timeline row. Only the row of the conclusion (or withdrawal) fills
+// "Hazard class" (16) and "Outcome (Hazard)" (17), one hazard per line.
+const corapEvaluationKey = (record: string[]) => JSON.stringify(record.slice(0, 13));
+const CORAP_DISMISSED_OUTCOME = /^SEV concluded that the hazard is unlikely|^No \(Hazard not supported/;
+
+// Hazards that each evaluation concluded are unlikely or not supported.
+// Inconclusive and confirmed hazards are kept.
+const readCorapDismissedConcerns = async (filepath: string) => {
+  const records: string[][] = parseSync(await fs.readFile(filepath, 'utf8'), { from_line: 2, bom: true });
+  const dismissed = new Map<string, Set<string>>();
+  for (const record of records) {
+    const hazards = record[16].split('\n');
+    const outcomes = record[17].split('\n');
+    hazards.forEach((hazard, i) => {
+      if (outcomes[i]?.match(CORAP_DISMISSED_OUTCOME)) {
+        const key = corapEvaluationKey(record);
+        dismissed.set(key, (dismissed.get(key) ?? new Set()).add(hazard));
+      }
+    });
+  }
+  return dismissed;
 }
 
 
@@ -217,11 +242,15 @@ const main = async () => {
     });
 
   // REACH
+  const corapDismissedConcerns = await readCorapDismissedConcerns('./sources/reach-corap.csv');
   await treatDirtyCSV('./sources/reach-corap.csv', 0, 3, ['Name', 'CAS', 'Concern', 'Status', 'EC'], (name, newCas, record, newEc) => {
-    return [name, newCas, record[7], record[8], newEc];
+    const dismissed = corapDismissedConcerns.get(corapEvaluationKey(record)) ?? new Set();
+    const concern = record[8]
+      .split('\n')
+      .filter((concern) => concern !== '-' && !dismissed.has(concern))
+      .join('; ');
+    return [name, newCas, concern, record[4], newEc];
   }, treatEchaCas, isEchaCasEmpty, {
-    delimiter: '\t',
-    fromLine: 15,
     ecIndex: 2,
     isEcEmpty: isEchaCasEmpty,
   });
