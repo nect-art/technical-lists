@@ -47,6 +47,7 @@ const main = async () => {
     const [cas, name, ncs] = record;
     const matter = new Matter(name);
     matter.cas = new CAS(cas);
+    matter.inIfraTransparencyList = true;
     if (ncs.trim() !== '') {
       matter.ncs = ncs.trim();
     }
@@ -57,30 +58,7 @@ const main = async () => {
     const [name, cas, type, amendment] = record;
     const newMatter: Matter = new Matter(name);
     newMatter.cas = new CAS(cas);
-    newMatter.ifraRestriction = type;
-    newMatter.ifraAmendment = amendment;
-    const iterator = allMatters.values();
-    let found = false;
-    while (true) {
-      const matter = iterator.next();
-      if (matter.done) {
-        break;
-      }
-      if (matter.value.equals(newMatter)) {
-        found = true;
-        matter.value.merge(newMatter);
-      }
-    }
-    // if (!found) {
-    //   allMatters.add(newMatter);
-    // }
-  });
-
-  await processFile('./treated/eu-annex-iii-treated.csv', (record) => {
-    const [name, cas, type, amendment] = record;
-    const newMatter: Matter = new Matter(name);
-    newMatter.cas = new CAS(cas);
-    newMatter.ifraRestriction = type;
+    newMatter.setIfraStandardType(type);
     newMatter.ifraAmendment = amendment;
     const iterator = allMatters.values();
     let found = false;
@@ -99,34 +77,59 @@ const main = async () => {
     }
   });
 
-  // COSMETIC REGULATION
-  await processFile('./treated/eu-annex-ii-treated.csv', (record) => {
-    const cas = new CAS(record[1]);
+  await processFile('./treated/eu-annex-iii-treated.csv', (record) => {
+    const [name, cas] = record;
+    const newMatter: Matter = new Matter(name);
+    newMatter.cas = new CAS(cas);
     const iterator = allMatters.values();
+    let found = false;
     while (true) {
       const matter = iterator.next();
       if (matter.done) {
         break;
       }
-      if (matter.value.cas?.equals(cas)) {
-        matter.value.forbiddenInEU = true;
+      if (matter.value.equals(newMatter)) {
+        found = true;
+        matter.value.merge(newMatter);
       }
+    }
+    if (!found) {
+      allMatters.add(newMatter);
+    }
+  });
+
+  // COSMETIC REGULATION
+  // Substances prohibited by Annex II are left out of compiled.csv. They are
+  // flagged at the end, so that the flag also reaches substances added by the
+  // lists processed below.
+  const annexIiCas: CAS[] = [];
+  await processFile('./treated/eu-annex-ii-treated.csv', (record) => {
+    if (record[1] !== '') {
+      annexIiCas.push(new CAS(record[1]));
     }
   });
 
   await processFile('./treated/clp-treated.csv', (record) => {
     const cas = new CAS(record[1]);
     const name = record[0].trim();
+    const newMatter: Matter = new Matter(name);
+    newMatter.cas = cas;
     const iterator = allMatters.values();
+    let found = false;
     while (true) {
       const matter = iterator.next();
       if (matter.done) {
         break;
       }
       if (matter.value.cas?.equals(cas)) {
+        found = true;
         matter.value.euClpClassification = record[2];
         addName(name, matter.value);
       }
+    }
+
+    if (!found) {
+      allMatters.add(newMatter);
     }
   });
 
@@ -134,17 +137,23 @@ const main = async () => {
   await processFile('./treated/circ-treated.csv', (record) => {
     const cas = new CAS(record[1]);
     const name = record[0].trim();
+    const newMatter: Matter = new Matter(name);
     const standard = record[2] ? record[2].trim() : '';
     const iterator = allMatters.values();
+    let found = false;
     while (true) {
       const matter = iterator.next();
       if (matter.done) {
         break;
       }
       if (matter.value.cas?.equals(cas) && standard !== '') {
+        found = true;
         matter.value.circ = standard;
         addName(name, matter.value);
       }
+    }
+    if (!found) {
+      allMatters.add(newMatter);
     }
   });
 
@@ -152,16 +161,24 @@ const main = async () => {
     if (record[2].match(/development|inconclusive|ED HH|postponed/i) === null) {
       return;
     }
+    const name = record[0];
     const cas = new CAS(record[1]);
+    const newMatter: Matter = new Matter(name);
     const iterator = allMatters.values();
+    let found = false;
     while (true) {
       const matter = iterator.next();
       if (matter.done) {
         break;
       }
       if (matter.value.cas?.equals(cas)) {
+        found = true;
         matter.value.euEndocrinianDisruptor = true;
       }
+    }
+
+    if (!found) {
+      allMatters.add(newMatter);
     }
   });
 
@@ -225,9 +242,9 @@ const main = async () => {
   });
 
   await processFile('./treated/reach-svhc-intentions-until-outcome-treated.csv', (record) => {
-    if (record[3].match(/not identified|withdrawn/i) !== null) {
+    /*if (record[3].match(/not identified|withdrawn/i) !== null) {
       return;
-    }
+    }*/
     const cas = new CAS(record[1]);
     const iterator = allMatters.values();
     while (true) {
@@ -266,12 +283,26 @@ const main = async () => {
     'NCS',
   ]);
   allMatters.forEach((matter) => {
+    matter.forbiddenInEU = annexIiCas.some((cas) => matter.cas?.equals(cas));
     const matterIsCMR = isCMR(matter);
     const matterIsPE = isPE(matter);
-    if (matterIsPE || matterIsCMR) {
+    // Substances added by the other lists are only used for cross-referencing.
+    // IFRA prohibitions and restrictions are left out, specifications stay.
+    if (
+      (matterIsPE || matterIsCMR)
+      && matter.inIfraTransparencyList
+      && !matter.forbiddenInEU
+      && !matter.ifraProhibited
+      && !matter.ifraRestricted
+    ) {
       compiledCsv.push([
         matter.name,
-        matter.otherNames.join(' / '),
+        // CLP names list synonyms separated by ";", which spreadsheet imports
+        // can take for a column separator
+        matter.otherNames
+          .flatMap((name) => name.split(';'))
+          .map((name) => name.trim())
+          .join(' / '),
         matter.cas ? matter.cas.toString() : '',
         matterIsCMR ? 'yes' : '',
         matterIsPE ? 'yes' : '',

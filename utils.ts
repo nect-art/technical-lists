@@ -58,6 +58,7 @@ export class Matter {
   name: string;
   otherNames: string[];
   ncs?: string;
+  inIfraTransparencyList: boolean;
 
   // not merged
   forbiddenInEU: boolean;
@@ -68,19 +69,46 @@ export class Matter {
   euClpClassification?: string;
   reachIntentionConcern: string;
   circ?: string;
-  ifraRestriction?: string;
+  // IFRA standards, see setIfraStandardType
+  ifraProhibited: boolean;
+  ifraRestricted: boolean;
+  ifraSpecification: boolean;
   ifraAmendment: string;
   ifraAutoclassified: boolean;
 
   constructor(name: string) {
     this.name = name;
     this.otherNames = [];
+    this.inIfraTransparencyList = false;
     this.forbiddenInEU = false;
     this.euEndocrinianDisruptor = false;
     this.deductEndocrinianDisruptor = false;
     this.reachIntentionConcern = '';
+    this.ifraProhibited = false;
+    this.ifraRestricted = false;
+    this.ifraSpecification = false;
     this.ifraAmendment = '';
     this.ifraAutoclassified = false;
+  }
+
+  // An IFRA standard is typed P (prohibition), R (restriction) or
+  // S (specification). One standard can combine several, e.g. "R-S" or "P-S".
+  setIfraStandardType(type: string): void {
+    for (const letter of type.split('-')) {
+      switch (letter.trim()) {
+        case 'P':
+          this.ifraProhibited = true;
+          break;
+        case 'R':
+          this.ifraRestricted = true;
+          break;
+        case 'S':
+          this.ifraSpecification = true;
+          break;
+        default:
+          throw new Error(`Unknown IFRA standard type "${type}" for ${this.name}`);
+      }
+    }
   }
 
   equals(matter: Matter) {
@@ -107,6 +135,11 @@ export class Matter {
     this.cas = this.cas || matter.cas;
     this.ec = this.ec || matter.ec;
     this.ncs = this.ncs || matter.ncs;
+    this.inIfraTransparencyList = this.inIfraTransparencyList || matter.inIfraTransparencyList;
+    this.ifraProhibited = this.ifraProhibited || matter.ifraProhibited;
+    this.ifraRestricted = this.ifraRestricted || matter.ifraRestricted;
+    this.ifraSpecification = this.ifraSpecification || matter.ifraSpecification;
+    this.ifraAmendment = this.ifraAmendment || matter.ifraAmendment;
   }
     
 
@@ -184,7 +217,7 @@ export const removeBrackets = (name: string) => {
 
 export const shouldBeIncluded = (matter: Matter) => {
   return !matter.forbiddenInEU
-        && matter?.ifraRestriction !== 'P'
+        && !matter.ifraProhibited
         && !matter.cas?.equals(new CAS('64-17-5')) // remove ethanol
         && !matter.ncs;
 }
