@@ -234,12 +234,9 @@ const main = async () => {
     isEcEmpty: isEchaCasEmpty,
   });
 
-  // ED
-  await treatDirtyCSV('./sources/endocrinian-disruptor-eu.csv', 0, 3, ['Name', 'CAS', 'Conclusion', 'EC'], (name, newCas, record, newEc) => {
-    return [name, newCas, record[6], newEc];
+  await treatDirtyCSV('./sources/endocrinian-disruptor-eu.csv', 0, 3, ['Name', 'CAS', 'Status', 'Outcome', 'Stage', 'EC'], (name, newCas, record, newEc) => {
+    return [name, newCas, record[9], record[8].split('\n').join('; '), record[4], newEc];
   }, treatEchaCas, isEchaCasEmpty, {
-    delimiter: '\t',
-    fromLine: 20,
     ecIndex: 2,
     isEcEmpty: isEchaCasEmpty,
   });

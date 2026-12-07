@@ -158,7 +158,11 @@ const main = async () => {
   });
 
   await processFile('./treated/endocrinian-disruptor-eu-treated.csv', (record) => {
-    if (record[2].match(/development|inconclusive|ED HH|postponed/i) === null) {
+    // Flag ongoing assessments, assessments closed without an outcome (e.g.
+    // withdrawn), and human health or inconclusive outcomes. Outcomes that are
+    // environment-only or "Conclusive data - no ED" don't count.
+    const [, , status, outcome] = record;
+    if (status !== 'Ongoing' && outcome !== '-' && outcome.match(/human health|inconclusive/i) === null) {
       return;
     }
     const name = record[0];

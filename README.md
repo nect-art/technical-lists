@@ -23,7 +23,7 @@ The sources are the following:
 
 - IFRA-IOFI-LM manual of autoclassification (`sources/ifra-iofi-lm.csv`)
 
-- [ECHA Endocrine disruptor assessment list](https://echa.europa.eu/fr/ed-assessment) (`sources/endocrinian-disruptor-eu.csv`)
+- [ECHA Endocrine disruptor assessment list](https://chem.echa.europa.eu/activity-lists/edAssessment) (`sources/endocrinian-disruptor-eu.csv`)
 
 - [Lists I, II, III of the Danish Environmental Protection Agency](https://edlists.org) (`sources/endocrinian-disruptor-eu-2.csv`, `sources/endocrinian-disruptor-eu-3.csv`, `sources/endocrinian-disruptor-eu-4.csv`)
 
