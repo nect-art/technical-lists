@@ -253,9 +253,11 @@ const main = async () => {
       ecIndex: 3,
     });
   }
-  await treatDirtyCSV('./sources/endocrinian-disruptor-deduct.csv', 3, 1, ['Name', 'CAS'], (name, newCas) => {
+  await treatDirtyCSV('./sources/endocrinian-disruptor-deduct.csv', 5, 2, ['Name', 'CAS'], (name, newCas) => {
     return [name, newCas];
-  }, (cas) => [cas]);
+  }, (cas) => [cas.replace(/^CAS:/, '')], (cas) => cas === '', {
+    delimiter: '\t',
+  });
 
   // Autoclassified
   await treatDirtyCSV('./sources/ifra-iofi-lm.csv', 1, 4, ['Name', 'CAS'], (name, newCas) => {
